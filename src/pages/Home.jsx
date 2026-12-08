@@ -1,10 +1,10 @@
 import Hero from "./Hero";
 
-const App = () => {
+const Home = () => {
   return (
     <>
     <Hero/>
     </>
   )
 }
-export default App;
+export default Home;
