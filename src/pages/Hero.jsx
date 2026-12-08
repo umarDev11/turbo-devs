@@ -25,7 +25,7 @@ const Hero = () => {
                 ▶ Посмотреть презентацию
             </button>
             <button className="hero-btn-2">
-                Связаться с нами Umar
+                Связаться с нами
             </button>
           </div>
 
